@@ -1,0 +1,31 @@
+Summary
+-------
+Engineer focused on high-performance, real‑time data visualization. I build responsive, accessible UIs and low‑overhead rendering layers (Canvas/WebGL) optimized for 60fps under heavy workloads.
+
+Core Skills
+-----------
+- Languages: TypeScript, JavaScript, HTML, CSS
+- Frameworks: Next.js (App Router), React 18, Node.js
+- Rendering: Canvas 2D, OffscreenCanvas, WebGL basics, SVG
+- Performance: rAF loops, virtualization, memoization, profiling
+- Tooling: Vite/Next, ESLint, Prettier, Playwright/Cypress (basics)
+
+Selected Work
+-------------
+- Real-time performance dashboard rendering 10k–100k points at interactive framerates.
+- Custom virtualization for large tabular data with sub-5ms scroll handlers.
+- Edge-friendly API handlers and streaming UI with Suspense boundaries.
+
+How I Work
+----------
+- Performance-first: measure, profile, optimize hot paths, and cap memory.
+- DX focus: clean types, small primitives, composable hooks, clear ownership.
+- Reliability: predictable state, effect cleanup, and bounded resource usage.
+
+Current Interests
+-----------------
+- Web Workers + OffscreenCanvas for background rendering
+- Level-of-detail rendering and min/max bucketing for time-series
+- WebGL overlays for extremely high-density visualization
+
+
